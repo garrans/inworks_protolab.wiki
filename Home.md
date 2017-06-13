@@ -4,3 +4,6 @@ Welcome to the inworks_protolab wiki!
 
 
 ![]
+![Slack](https://a.slack-edge.com/ae57/img/slack_api_logo.png)
+
+
